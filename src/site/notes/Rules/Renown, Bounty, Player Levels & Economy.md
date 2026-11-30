@@ -6,7 +6,7 @@
 
 We level up based on MILESTONES. This means no EXP will be awarded for fights, major character choices, or story checkpoints. Instead, you will gain levels by reaching major story checkpoints, performing major heroic feats of renown, and/or raising your threat level ("bounty"). 
 
-**Renown/Bounty**
+**Renown/Bounty/Levels**
 This is a combination of your character level and in-game accomplishments (good or bad). The gist of this is that as you level up, you are expected to become more and more notorious (or potentially notorious). 
 
 The "Bounty" is the average price that would be placed on an individual adventurer's head, should they turn traitor to the Empire. Bandits, cults, and dark powers have adopted the same system for their own purposes. 
@@ -19,3 +19,30 @@ The "Bounty" is the average price that would be placed on an individual adventur
 > **Level 16-18: Imperial Magister (15000gp)**. You have continued to build your power base and now hold position at the Imperial Court, purely on your own prowess (likely more often than not alongside your Party). You may have access to a modest militia or armed force as needed. You are a mover of forces, and may even challenge the greats of the Empire should you approach with great cunning. 
 > **Level 19: The Dangerous (30,000gp)**. You are treated as a one-person army. Very few such persons exist; your very existence is a national security threat. Your ability to travel internationally is often restricted (on paper), out of fear that your words can start an international incident. 
 > **Level 20+: The Divine (100,000gp)**. You are now walking the Path to Divinity. The Empire listens to your every word; out of idolatry or suspicion, you cannot tell. You have consistently held your own against the dark forces that threaten the Material Plane, and are now considered semi-divine. You have significant impact over not only the Empire, and have indelibly enshrined yourself as a foundational part of its history. 
+
+
+**Economy** 
+
+The Empire's economy follows the following: 
+> Copper --> Silver --> Gold. 
+> 100 copper makes one silver. 
+> 100 silver makes one gold. 
+
+Examples of income thresholds:
+> An average village worker (e.g., farmhand) will make about 1 silver per day. This is enough to fund a meagre subsistence for a family of 4-6. 
+
+> A village headsman is paid a stipend of 5 silver per day. They are also expected to pay some of the village's funds out of pocket, from this stipend. 
+
+> A journeyman craftsman would make anywhere from 3-10 silver per day. 
+
+> A master craftsman would make about 8-20 silver per day. 
+
+> A mystral craftsman would make over 30 silver per day. 
+
+> A legendary craftsman would make no less than 1 gold per day on average. 
+
+> Low-ranked lords are expected to keep a coffer of about 500 gold to handle emergencies. 
+
+> Higher-ranked lords are expected to keep a coffer of anywhere from 1,000-50,000 gold to handle emergencies. 
+
+All persons at the age of majority are expected to pay a tithe of 15% per year to the Imperial Treasury in times of peace, and 20% in times of war. 
